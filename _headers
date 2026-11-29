@@ -1,0 +1,4 @@
+# Cloudflare Pages: cache das imagens e fontes (30 dias).
+# Ao trocar uma imagem, troque também o nome do arquivo.
+/assets/*
+  Cache-Control: public, max-age=2592000
